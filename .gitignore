@@ -1,0 +1,17 @@
+# IDE / Agent
+.trae/
+.cursor/
+.cursorrules
+.windsurf/
+.cline/
+
+# lib
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+
+# logs
+*.log
+.DS_Store
